@@ -3,28 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>xenodot-twin — live demos</title>
+<title>xenodot-twin — live digital-twin demos</title>
 <style>
-  :root { color-scheme: light dark; }
-  body { font: 16px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 3rem auto; padding: 0 1.2rem; }
-  h1 { font-size: 1.6rem; margin: 0 0 .3rem; }
-  p.sub { color: #888; margin: 0 0 2rem; }
-  ul { list-style: none; padding: 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
-  li { border: 1px solid #8884; border-radius: .6rem; overflow: hidden; }
+  :root { color-scheme: light dark; --fg:#111; --muted:#667; --card:#fff; --line:#0002; --badge:#0000000d; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8e8ea; --muted:#9aa; --card:#17181b; --line:#fff2; --badge:#ffffff12; } }
+  * { box-sizing: border-box; }
+  body { font: 16px/1.6 system-ui, -apple-system, sans-serif; color: var(--fg); max-width: 64rem; margin: 0 auto; padding: 3.2rem 1.2rem 4rem; }
+  h1 { font-size: 1.75rem; letter-spacing: -.02em; margin: 0 0 .4rem; }
+  .lede { color: var(--muted); font-size: 1.05rem; margin: 0 0 .5rem; max-width: 42rem; }
+  .note { color: var(--muted); font-size: .9rem; margin: 0 0 2.4rem; max-width: 42rem; }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); }
+  li { border: 1px solid var(--line); border-radius: .8rem; overflow: hidden; background: var(--card); transition: transform .12s ease, box-shadow .12s ease; }
+  li:hover { transform: translateY(-2px); box-shadow: 0 .5rem 1.5rem #0003; }
   a { text-decoration: none; color: inherit; display: block; }
-  .poster { aspect-ratio: 16/9; background: #8882 center/cover no-repeat; display: block; }
-  .name { padding: .7rem .9rem; font-weight: 600; }
-  footer { margin-top: 3rem; color: #888; font-size: .85rem; }
-  code { background: #8882; padding: .1em .35em; border-radius: .25em; }
+  .poster { aspect-ratio: 16/10; background: #8881 center/cover no-repeat; display: block; }
+  .cbody { padding: .85rem 1rem 1.1rem; }
+  .name { font-weight: 650; font-size: 1.05rem; letter-spacing: -.01em; }
+  .blurb { color: var(--muted); font-size: .9rem; margin: .3rem 0 .7rem; display: block; }
+  .badge { display: inline-block; font-size: .74rem; color: var(--muted); background: var(--badge); border-radius: 1rem; padding: .15rem .6rem; }
+  footer { margin-top: 3rem; color: var(--muted); font-size: .88rem; line-height: 1.7; }
+  a.link { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+  code { background: var(--badge); padding: .1em .4em; border-radius: .3em; font-size: .85em; }
 </style>
 </head>
 <body>
-<h1>xenodot-twin — live demos</h1>
-<p class="sub">No-threads Godot / WASM digital-twin viewers, autoplaying recorded telemetry. Served static on GitHub Pages.</p>
+<h1>xenodot-twin — live digital-twin demos</h1>
+<p class="lede">Data-bound 3D digital twins running entirely in your browser — a Godot / WebAssembly viewer replaying recorded telemetry, painting each tag onto the model. No server, no plugins, nothing to install.</p>
+<p class="note">Orbit with the mouse (drag to rotate, scroll to zoom); the recording plays automatically on load. Each demo is a single static page — the model, the tag&#8594;geometry binding map and the recording are all baked into one <code>.pck</code>.</p>
 <ul>
-  <li><a href="duplex/index.html"><span class="poster" style="background-image:url('duplex/poster.png')"></span><span class="name">duplex</span></a></li>
-  <li><a href="plant/index.html"><span class="poster" style="background-image:url('plant/poster.png')"></span><span class="name">plant</span></a></li>
+  <li><a href="duplex/index.html"><span class="poster" style="background-image:url('duplex/poster.png')"></span><span class="cbody"><span class="name">Duplex — BIM building</span><span class="blurb">A real IFC/BIM residential building (the buildingSMART Duplex_A sample): room temperatures, boiler, solar output and the entrance door, painted live from recorded telemetry.</span><span class="badge">Real BIM model · buildingSMART sample</span></span></a></li>
+  <li><a href="plant/index.html"><span class="poster" style="background-image:url('plant/poster.png')"></span><span class="cbody"><span class="name">Plant — tank farm & pump skid</span><span class="blurb">A synthetic process-plant twin: tank levels, pump temperature and flow, motor RPM and valve position, each painted live from recorded telemetry.</span><span class="badge">Synthetic demonstration model</span></span></a></li>
 </ul>
-<footer>Built by <code>tools/twin_publish_web.sh</code> (xenodot-twin). Each demo bakes its model, binding map and recording into the pck — no server, no headers.</footer>
+<footer>
+Built with <a class="link" href="https://github.com/arthur0n/xenodot-twin">xenodot-twin</a> — an agent-built pipeline that turns a 3D/BIM model into a data-bound twin viewer. Each demo bakes its model, binding map and recording into the <code>.pck</code> and ships as a static, no-threads WebAssembly build (no cross-origin-isolation headers), served straight from GitHub Pages.
+</footer>
 </body>
 </html>
