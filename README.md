@@ -53,6 +53,11 @@ Each demo is one static page: model, tag→geometry **binding map** and **record
 into a single `.pck` beside a WebAssembly viewer — serves from plain GitHub Pages, no special
 headers. The same viewer runs against live WebSocket feeds when deployed for real.
 
+Every recording above is **checked, not just replayed**: the framework re-runs it twice through the
+same playback engine and confirms the SHA-256 fingerprint of everything it paints matches
+byte-for-byte before it ships — so what you're watching is a reproducible replay, not an animation
+that approximates the data. [How the determinism gate works](https://github.com/arthur0n/xenodot-twin/blob/main/plugin-twin/skills/twin-playback/SKILL.md#the-determinism-gate-toolscheck_playbackgd--skill-twin-verify-step).
+
 Every demo here was **built and published by an agent pipeline in one command** —
 that's the actual product:
 
