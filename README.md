@@ -1,4 +1,6 @@
-<h1 align="center">Xenodot Twin — Live Demos</h1>
+<p align="center"><img src="https://raw.githubusercontent.com/arthur0n/xenodot-twin/main/assets/full_logo.png" alt="Xenodot Twin" width="340"></p>
+
+<h1 align="center">Live Demos</h1>
 
 <p align="center">
   <a href="https://arthur0n.github.io/xenodot-twin-demos/plant/">
