@@ -1,16 +1,16 @@
-<p align="center"><img src="https://raw.githubusercontent.com/arthur0n/xenodot-twin/main/assets/full_logo.png" alt="Xenodot Twin" width="340"></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/arthur0n/xenodot-twin/main/assets/full_logo.png" alt="Xenodot Twin" width="380" />
+</p>
 
-<h1 align="center">Live Demos</h1>
+# Xenodot Twin — Live Demos
+
+> **Real 3D digital twins, painting live data — running entirely in your browser.**
+> No server. No plugins. Nothing to install. Click and watch.
 
 <p align="center">
   <a href="https://arthur0n.github.io/xenodot-twin-demos/plant/">
     <img src="plant/hero.gif" alt="A live digital twin of a process plant — tanks, pumps and valves coloring in real time as recorded telemetry replays" width="640">
   </a>
-</p>
-
-<p align="center">
-  <b>Real 3D digital twins, painting live data — running entirely in your browser.</b><br>
-  No server. No plugins. Nothing to install. Click and watch.
 </p>
 
 <p align="center">
