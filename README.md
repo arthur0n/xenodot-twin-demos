@@ -1,37 +1,59 @@
-# xenodot-twin — live demos
+<h1 align="center">Xenodot Twin — Live Demos</h1>
 
-Data-bound 3D digital twins that run **entirely in your browser**. Each demo is a
-Godot / WebAssembly viewer that loads a model, joins live tag values to its geometry,
-and replays recorded telemetry — painting temperatures, levels, flows and states onto
-the model as it plays. No server, no plugins, nothing to install.
+<p align="center">
+  <a href="https://arthur0n.github.io/xenodot-twin-demos/plant/">
+    <img src="plant/hero.gif" alt="A live digital twin of a process plant — tanks, pumps and valves coloring in real time as recorded telemetry replays" width="640">
+  </a>
+</p>
 
-**▶ [View the demos](https://arthur0n.github.io/xenodot-twin-demos/)**
+<p align="center">
+  <b>Real 3D digital twins, painting live data — running entirely in your browser.</b><br>
+  No server. No plugins. Nothing to install. Click and watch.
+</p>
+
+<p align="center">
+  <a href="https://arthur0n.github.io/xenodot-twin-demos/"><b>▶&nbsp;&nbsp;OPEN THE DEMOS</b></a>
+</p>
+
+---
 
 ## The demos
 
-| Demo                                                                | What you're seeing                                                                                                             | Model                                                             |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------- |
-| **[Plant](https://arthur0n.github.io/xenodot-twin-demos/plant/)**   | A process plant — tank levels, pump temperature and flow, motor RPM and valve position, each painted live from a recorded run. | Synthetic demonstration model (a generated tank farm / pump skid) |
-| **[Duplex](https://arthur0n.github.io/xenodot-twin-demos/duplex/)** | A residential building — room temperatures, boiler, solar output and the entrance door state.                                  | Real IFC/BIM model — the buildingSMART **Duplex_A** sample        |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://arthur0n.github.io/xenodot-twin-demos/plant/">
+        <img src="plant/poster.png" alt="Plant demo — tank farm and pump skid painted by live values" width="100%"><br>
+        <b>🏭 Plant</b>
+      </a><br>
+      Tank levels, pump temperature &amp; flow, motor RPM, valve states —
+      every element painted live from a recorded run.<br>
+      <sub>Synthetic demonstration model (generated tank farm / pump skid)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://arthur0n.github.io/xenodot-twin-demos/duplex/">
+        <img src="duplex/poster.png" alt="Duplex demo — a real BIM building with room temperatures and equipment state" width="100%"><br>
+        <b>🏠 Duplex</b>
+      </a><br>
+      A real building — room temperatures, boiler, solar output and the
+      entrance door, live on real BIM geometry.<br>
+      <sub>Real IFC/BIM model — the buildingSMART <b>Duplex_A</b> sample</sub>
+    </td>
+  </tr>
+</table>
 
-Colour ramps encode each value (e.g. tank level dark→green, temperature blue→red);
-a floating label shows valve/door state. The timeline bar at the bottom scrubs the
-recording.
+**Drag** to orbit · **scroll** to zoom · the recording **autoplays** — scrub it with the timeline bar.
+Colour tells the story: tank level dark→green, temperature blue→red; labels show valve and door state.
 
-## Controls
+## How this exists
 
-- **Drag** to orbit, **scroll** to zoom.
-- The recording **plays automatically** on load; use the timeline bar to scrub or pause.
+Each demo is one static page: model, tag→geometry **binding map** and **recording** baked
+into a single `.pck` beside a WebAssembly viewer — serves from plain GitHub Pages, no special
+headers. The same viewer runs against live WebSocket feeds when deployed for real.
 
-## How it works
+Every demo here was **built and published by an agent pipeline in one command** —
+that's the actual product:
 
-Each demo ships as a single static page. The model, the tag→geometry **binding map**,
-and the **recording** are all baked into one `.pck` next to a no-threads WebAssembly
-build — so it needs **no cross-origin-isolation headers** and serves straight from
-GitHub Pages. The live data source is turned off in these builds; the baked recording
-drives every visual (the same viewer runs against a live WebSocket feed when deployed
-for real).
-
-Built with **[xenodot-twin](https://github.com/arthur0n/xenodot-twin)** — an
-agent-built pipeline that turns a 3D/BIM model into a data-bound twin viewer and
-publishes it here via `tools/twin_publish_web.sh`.
+<p align="center">
+  <a href="https://github.com/arthur0n/xenodot-twin"><b>⚙ xenodot-twin — the framework that builds these</b></a>
+</p>
