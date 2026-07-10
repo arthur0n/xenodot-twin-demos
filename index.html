@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xenodot-twin — live demos</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 3rem auto; padding: 0 1.2rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 .3rem; }
+  p.sub { color: #888; margin: 0 0 2rem; }
+  ul { list-style: none; padding: 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+  li { border: 1px solid #8884; border-radius: .6rem; overflow: hidden; }
+  a { text-decoration: none; color: inherit; display: block; }
+  .poster { aspect-ratio: 16/9; background: #8882 center/cover no-repeat; display: block; }
+  .name { padding: .7rem .9rem; font-weight: 600; }
+  footer { margin-top: 3rem; color: #888; font-size: .85rem; }
+  code { background: #8882; padding: .1em .35em; border-radius: .25em; }
+</style>
+</head>
+<body>
+<h1>xenodot-twin — live demos</h1>
+<p class="sub">No-threads Godot / WASM digital-twin viewers, autoplaying recorded telemetry. Served static on GitHub Pages.</p>
+<ul>
+  <li><a href="duplex/index.html"><span class="poster" style="background-image:url('duplex/poster.png')"></span><span class="name">duplex</span></a></li>
+  <li><a href="plant/index.html"><span class="poster" style="background-image:url('plant/poster.png')"></span><span class="name">plant</span></a></li>
+</ul>
+<footer>Built by <code>tools/twin_publish_web.sh</code> (xenodot-twin). Each demo bakes its model, binding map and recording into the pck — no server, no headers.</footer>
+</body>
+</html>
