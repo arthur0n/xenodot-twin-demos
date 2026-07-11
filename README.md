@@ -77,7 +77,7 @@ headers. The same viewer runs against live WebSocket feeds when deployed for rea
 Every recording above is **checked, not just replayed**: the framework re-runs it twice through the
 same playback engine and confirms the SHA-256 fingerprint of everything it paints matches
 byte-for-byte before it ships — so what you're watching is a reproducible replay, not an animation
-that approximates the data. [How the determinism gate works](https://github.com/arthur0n/xenodot-twin/blob/main/plugin-twin/skills/twin-playback/SKILL.md#the-determinism-gate-toolscheck_playbackgd--skill-twin-verify-step).
+that approximates the data. [How the determinism gate works](https://github.com/arthur0n/xenodot-twin/blob/main/plugin/skills/twin-playback/SKILL.md#the-determinism-gate-toolscheck_playbackgd--skill-twin-verify-step).
 
 Every demo here was **built and published by an agent pipeline in one command** —
 that's the actual product:
