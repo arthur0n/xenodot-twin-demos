@@ -42,6 +42,27 @@
       <sub>Real IFC/BIM model — the buildingSMART <b>Duplex_A</b> sample</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://arthur0n.github.io/xenodot-twin-demos/usd-plant/">
+        <img src="usd-plant/poster.png" alt="USD plant demo — a process plant imported from an OpenUSD stage, painted by live values" width="100%"><br>
+        <b>🧩 Plant — via OpenUSD</b>
+      </a><br>
+      The same process plant, imported from an <b>OpenUSD</b> (<code>.usda</code>)
+      stage: each USD prim path is the tag&rarr;geometry join key, painted live
+      from a recorded run.<br>
+      <sub>Synthetic demonstration model — generated <code>plant.usda</code> (our own, CC0)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://arthur0n.github.io/xenodot-twin-demos/bim-schependomlaan/">
+        <img src="bim-schependomlaan/poster.png" alt="Schependomlaan demo — a real BIM building painted by recorded telemetry" width="100%"><br>
+        <b>🏢 Schependomlaan</b>
+      </a><br>
+      A larger real IFC/BIM building, every element painted live from a
+      recorded run.<br>
+      <sub>Real IFC/BIM model — the open Schependomlaan sample</sub>
+    </td>
+  </tr>
 </table>
 
 **Drag** to orbit · **scroll** to zoom · the recording **autoplays** — scrub it with the timeline bar.
